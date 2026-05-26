@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seema Ghimire — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Seema Ghimire — Electronics and Communication Engineering Student | IoT & STEM Educator">
+</head>
+<body>
+  <canvas id="particle-canvas" class="particles"></canvas>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Seema <span>G.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+        <button id="hamburger" class="icon-btn"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1>Seema Ghimire</h1>
+          <p class="title">Electronics and Communication Engineering Student</p>
+          <p class="subtitle">Full-scholarship Electronics and Communication Engineering student passionate about IoT, Embedded Systems, Cloud Computing, STEM Education, and Innovative Technology Solutions.</p>
+
+          <div class="typing">
+            <span id="typed"></span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#" class="btn primary" id="downloadCv">Download CV</a>
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#projects" class="btn outline">View Projects</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="glass-card profile-card">
+            <div class="profile-pic" aria-hidden="true">
+              <!-- Placeholder avatar -->
+              <svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile placeholder">
+                <defs>
+                  <linearGradient id="g" x1="0" x2="1">
+                    <stop offset="0%" stop-color="#00f0ff" />
+                    <stop offset="100%" stop-color="#3a5bdc" />
+                  </linearGradient>
+                </defs>
+                <rect rx="20" width="180" height="180" fill="url(#g)" />
+                <circle cx="90" cy="60" r="32" fill="rgba(255,255,255,0.9)" />
+                <rect x="35" y="110" width="110" height="40" rx="8" fill="rgba(255,255,255,0.9)" />
+              </svg>
+            </div>
+            <div class="profile-info">
+              <h3>Electronics • IoT • STEM</h3>
+              <p>IoT Developer • STEM Teacher • PCB Enthusiast</p>
+              <div class="socials">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="mailto:seema@example.com"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title"><span class="icon-circle"><i class="fas fa-user"></i></span>About</h2>
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <h3>About Me</h3>
+            <p>Full scholarship engineering student with a strong passion for engineering and education. Experienced in tutoring and mentoring students, actively involved with STEM teaching at Nepatronix. Interested in IoT, Embedded Systems, Cloud Computing, and PCB Design. Strong communication and leadership skills and a deep passion for innovation and practical learning.</p>
+            <ul>
+              <li>Full-scholarship engineering student</li>
+              <li>Tutoring & mentoring experience</li>
+              <li>STEM teaching involvement at Nepatronix</li>
+              <li>IoT, Embedded Systems & PCB Design enthusiast</li>
+            </ul>
+          </div>
+          <div class="glass-card stats-card reveal">
+            <h3>Quick Facts</h3>
+            <div class="stats">
+              <div><strong>7th Sem</strong><span>Batch Topper (3.67 GPA)</span></div>
+              <div><strong>Full Scholarship</strong><span>Academic Excellence</span></div>
+              <div><strong>4+ yrs</strong><span>Teaching Experience</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title"><span class="icon-circle"><i class="fas fa-chart-line"></i></span>Skills</h2>
+        <div class="skills-grid">
+          <div class="glass-card skill-col reveal">
+            <h4>Technical Skills</h4>
+            <ul class="skill-list">
+              <li data-skill="85">C Programming</li>
+              <li data-skill="78">C++</li>
+              <li data-skill="75">MATLAB</li>
+              <li data-skill="70">Proteus</li>
+              <li data-skill="72">PCB Design</li>
+              <li data-skill="80">IoT Concepts</li>
+              <li data-skill="74">Embedded Systems</li>
+              <li data-skill="76">Arduino</li>
+              <li data-skill="70">Sensor Integration</li>
+              <li data-skill="65">Cloud Computing Basics</li>
+              <li data-skill="78">Hardware Troubleshooting</li>
+              <li data-skill="77">Circuit Design</li>
+            </ul>
+          </div>
+          <div class="glass-card skill-col reveal">
+            <h4>Teaching & Professional Skills</h4>
+            <ul class="skill-list">
+              <li data-skill="90">STEM Teaching</li>
+              <li data-skill="88">Student Mentoring</li>
+              <li data-skill="85">Communication Skills</li>
+              <li data-skill="80">Public Speaking</li>
+              <li data-skill="82">Leadership</li>
+              <li data-skill="84">Problem Solving</li>
+              <li data-skill="86">Team Collaboration</li>
+              <li data-skill="88">Mathematics Teaching</li>
+              <li data-skill="87">Science Teaching</li>
+              <li data-skill="83">Presentation Skills</li>
+            </ul>
+            <h4>Tools & Platforms</h4>
+            <div class="tools">
+              <span>Arduino IDE</span>
+              <span>Proteus</span>
+              <span>MATLAB</span>
+              <span>VS Code</span>
+              <span>GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="container">
+        <h2 class="section-title"><span class="icon-circle"><i class="fas fa-briefcase"></i></span>Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="time">STEM Teacher — Nepatronix</div>
+            <div class="desc">
+              <ul>
+                <li>Conducted STEM and robotics learning sessions</li>
+                <li>Guided students in practical electronics and robotics concepts</li>
+                <li>Project-based learning and beginner-friendly innovation activities</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="time">Private Home Tutor (2021 - Present)</div>
+            <div class="desc">
+              <ul>
+                <li>Taught Mathematics, Science, and Optional Mathematics</li>
+                <li>Guided students from Grade 4 to +2 level</li>
+                <li>Exam preparation and progress reporting</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title"><span class="icon-circle"><i class="fas fa-lightbulb"></i></span>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-media">
+              <div class="project-placeholder">Image</div>
+            </div>
+            <div class="project-body">
+              <h3>Smart Helmet for Accident Prevention and Detection</h3>
+              <p>Helmet detection, alcohol sensing, accident alert system, sensor integration and safety automation.</p>
+              <div class="tags"><span>IoT</span><span>Embedded</span><span>Sensors</span></div>
+              <div class="project-actions">
+                <a class="btn" href="#">View Project</a>
+                <a class="btn outline" href="#">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media"><div class="project-placeholder">Image</div></div>
+            <div class="project-body">
+              <h3>Smart Irrigation System</h3>
+              <p>Automated irrigation system with soil monitoring, sensor-based automation and water efficiency control.</p>
+              <div class="tags"><span>IoT</span><span>Automation</span></div>
+              <div class="project-actions"><a class="btn" href="#">View Project</a><a class="btn outline" href="#">GitHub</a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media"><div class="project-placeholder">Image</div></div>
+            <div class="project-body">
+              <h3>IoT Based Projects</h3>
+              <p>Sensor monitoring, automation concepts and microcontroller integration projects.</p>
+              <div class="tags"><span>Microcontroller</span><span>Sensors</span></div>
+              <div class="project-actions"><a class="btn" href="#">View Project</a><a class="btn outline" href="#">GitHub</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2 class="section-title"><span class="icon-circle"><i class="fas fa-concierge-bell"></i></span>Services</h2>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-chalkboard-teacher"></i></span>
+            <div>STEM Teaching</div>
+          </div>
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-microchip"></i></span>
+            <div>IoT Development</div>
+          </div>
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-project-diagram"></i></span>
+            <div>PCB Design</div>
+          </div>
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-home"></i></span>
+            <div>Home Tutoring</div>
+          </div>
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-hands-helping"></i></span>
+            <div>Engineering Mentoring</div>
+          </div>
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-robot"></i></span>
+            <div>Robotics Guidance</div>
+          </div>
+          <div class="service-card reveal">
+            <span class="icon-circle"><i class="fas fa-code"></i></span>
+            <div>Embedded Systems Learning</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-grid">
+          <div class="edu-card reveal">
+            <h4>SEE</h4>
+            <p>Janamandir Secondary School</p>
+          </div>
+          <div class="edu-card reveal">
+            <h4>+2 Science</h4>
+            <p>Bhadhrakali Secondary School</p>
+          </div>
+          <div class="edu-card reveal">
+            <h4>Bachelor in Electronics and Communication Engineering</h4>
+            <p>Cosmos College of Management and Technology — Full Scholarship, 7th Semester Batch Topper (3.67 GPA)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <div class="achievements-grid">
+          <div class="ach-card reveal"><h3><span class="counter" data-target="4">0</span>+</h3><p>Years Teaching</p></div>
+          <div class="ach-card reveal"><h3><span class="counter" data-target="8">0</span>+</h3><p>Students Mentored</p></div>
+          <div class="ach-card reveal"><h3>Full Scholarship</h3><p>Academic Award</p></div>
+          <div class="ach-card reveal"><h3>Batch Topper</h3><p>GPA 3.67</p></div>
+          <div class="ach-card reveal"><h3>Multiple Projects</h3><p>Engineering Projects</p></div>
+          <div class="ach-card reveal"><h3>STEM Experience</h3><p>Education at Nepatronix</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="testi-grid">
+          <div class="testi-card reveal">“Excellent teacher, made concepts easy.” — Student</div>
+          <div class="testi-card reveal">“Very supportive and insightful mentor.” — Parent</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <form id="contactForm" class="glass-card contact-form reveal">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+          <div class="contact-info glass-card reveal">
+            <h3>Get in touch</h3>
+            <p><strong>Phone:</strong> +977-980-XXXXXXX</p>
+            <p><strong>Email:</strong> seema@example.com</p>
+            <p><strong>Location:</strong> Kathmandu, Nepal</p>
+            <div class="socials">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="mailto:seema@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Seema Ghimire. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <button id="scrollTop" class="scroll-top" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
